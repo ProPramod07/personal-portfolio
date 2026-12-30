@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I. Pramod | CSE Student Portfolio</title>
+  <meta name="description" content="Portfolio of I. Pramod, B.Tech Computer Science and Engineering student at Nitte Meenakshi Institute of Technology.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23c8102e'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ffffff'>IP</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" id="header">
+    <nav class="nav wrap" aria-label="Main">
+      <a href="#home" class="logo">Pramod<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="progress" id="progress"></div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>I. Pramod</h1>
+          <p class="role"><span id="typed">Computer Science Student</span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="lead">B.Tech CSE student at Nitte Meenakshi Institute of Technology, working towards a career in data analytics.</p>
+          <div class="actions">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn ghost">Contact Me</a>
+          </div>
+        </div>
+        <div class="code-card" aria-hidden="true">
+          <div class="dots"><i></i><i></i><i></i></div>
+<pre><code><span class="k">student</span> = {
+  <span class="p">"name"</span>: <span class="s">"I. Pramod"</span>,
+  <span class="p">"degree"</span>: <span class="s">"B.Tech CSE"</span>,
+  <span class="p">"skills"</span>: [<span class="s">"C"</span>, <span class="s">"Python"</span>,
+             <span class="s">"Data Structures"</span>],
+  <span class="p">"goal"</span>: <span class="s">"Data Analyst"</span>
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap">
+        <h2 class="title reveal">About Me</h2>
+        <div class="grid two">
+          <div class="reveal">
+            <p>I am a Computer Science and Engineering student at Nitte Meenakshi Institute of Technology. I program in C and Python, and I have studied data structures using C.</p>
+            <p>I am interested in becoming a data analyst: turning raw data into clear answers that help people make decisions.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Quick facts</h3>
+            <ul class="facts">
+              <li><b>Degree</b><span>B.Tech, CSE</span></li>
+              <li><b>Institute</b><span>NMIT</span></li>
+              <li><b>Career goal</b><span>Data Analyst</span></li>
+              <li><b>Languages</b><span>C, Python</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="alt">
+      <div class="wrap">
+        <h2 class="title reveal">Education</h2>
+        <div class="timeline">
+          <article class="card reveal">
+            <span class="tag">Undergraduate</span>
+            <h3>B.Tech in Computer Science and Engineering</h3>
+            <p>Nitte Meenakshi Institute of Technology</p>
+            <!-- Add your years and CGPA, e.g. <p>2025 - 2029 | CGPA: 8.0</p> -->
+          </article>
+          <article class="card reveal">
+            <span class="tag">Achievement</span>
+            <h3>Smart India Hackathon (college level)</h3>
+            <p>Participated and received a certificate of participation.</p>
+          </article>
+          <!-- To add PUC / school, copy the <article> above and change the text -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="wrap">
+        <h2 class="title reveal">Skills</h2>
+        <div class="grid three">
+          <article class="card reveal"><div class="icon">C</div><h3>C Programming</h3><p>Writing structured programs with functions, arrays and pointers.</p></article>
+          <article class="card reveal"><div class="icon">Py</div><h3>Python</h3><p>Scripting and problem solving, and my route into data analysis.</p></article>
+          <article class="card reveal"><div class="icon">DS</div><h3>Data Structures</h3><p>Data structures implemented in C.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS: these are ideas, marked "Planned". Change them once you build them. -->
+    <section id="projects" class="alt">
+      <div class="wrap">
+        <h2 class="title reveal">Projects</h2>
+        <p class="sub reveal">Projects on my roadmap.</p>
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="chip active" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="python" aria-pressed="false">Python</button>
+          <button class="chip" data-filter="c" aria-pressed="false">C</button>
+        </div>
+        <div class="grid three">
+          <article class="card project reveal" data-category="python">
+            <span class="tag">Planned</span>
+            <h3>Student Marks Analyzer</h3>
+            <p>Read marks from a CSV file, compute averages and plot the results.</p>
+            <small>Python</small>
+            <button class="link-btn" data-details="Plan: load a CSV, clean missing values, find subject averages and top scores, then draw bar charts.">View details</button>
+          </article>
+          <article class="card project reveal" data-category="python">
+            <span class="tag">Planned</span>
+            <h3>Expense Tracker</h3>
+            <p>Record daily spending and summarise it by category and month.</p>
+            <small>Python</small>
+            <button class="link-btn" data-details="Plan: add expenses from a menu, save them to CSV, and report monthly totals for each category.">View details</button>
+          </article>
+          <article class="card project reveal" data-category="c">
+            <span class="tag">Planned</span>
+            <h3>Library Management System</h3>
+            <p>A console app to add, search, issue and return books.</p>
+            <small>C, Data Structures</small>
+            <button class="link-btn" data-details="Plan: store books in a linked list, search by title or ID, and save records to a file.">View details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap narrow">
+        <h2 class="title reveal">Contact</h2>
+        <p class="sub reveal">Have an internship, project or question? Send me a message.</p>
+        <form class="card reveal" id="form">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button type="submit" class="btn primary">Send Message</button>
+          <p id="status" role="status"></p>
+        </form>
+        <div class="socials reveal">
+          <a class="btn ghost" data-social="github" target="_blank" rel="noopener" hidden>GitHub</a>
+          <a class="btn ghost" data-social="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a>
+          <a class="btn ghost" data-social="email" hidden>Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="modal">
+    <h3 id="modalTitle"></h3>
+    <p id="modalText"></p>
+    <button class="btn primary" id="modalClose">Close</button>
+  </dialog>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> I. Pramod</p>
+    <a href="#home">Back to top &uarr;</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
